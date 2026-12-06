@@ -55,14 +55,14 @@
   },
   "devDependencies": {
     "@types/node": "catalog:types",
-    "esbuild": "catalog:dev",
-    "oxfmt": "catalog:dev",
-    "oxlint": "catalog:dev",
-    "oxlint-tsgolint": "catalog:dev",
-    "publint": "catalog:dev",
-    "tsdown": "catalog:dev",
-    "typescript": "catalog:dev",
-    "vitest": "catalog:testing"
+    "esbuild": "catalog:bundlers",
+    "oxfmt": "catalog:lint",
+    "oxlint": "catalog:lint",
+    "oxlint-tsgolint": "catalog:lint",
+    "publint": "catalog:build",
+    "tsdown": "catalog:build",
+    "typescript": "catalog:types",
+    "vitest": "catalog:test"
   },
   "peerDependencies": {
     "esbuild": ">=0.19.0"
