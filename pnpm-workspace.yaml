@@ -6,23 +6,27 @@ strictDepBuilds: true
 blockExoticSubdeps: true
 
 catalogs:
-  runtime:
-    yaml: 2.9.1
+  build:
+    publint: 0.3.25
+    tsdown: 0.23.7
 
-  dev:
+  bundlers:
     esbuild: 0.28.2
+
+  lint:
     oxfmt: 0.81.0
     oxlint: 1.96.0
     oxlint-tsgolint: 7.0.2009
-    publint: 0.3.25
-    tsdown: 0.23.7
-    typescript: 7.0.2
 
-  testing:
+  test:
     vitest: 5.1.2
 
   types:
     "@types/node": 26.6.11
+    typescript: 7.0.2
+
+  runtime:
+    yaml: 2.9.1
 
 onlyBuiltDependencies:
   - esbuild
